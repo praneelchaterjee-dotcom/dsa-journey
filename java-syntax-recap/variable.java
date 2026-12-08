@@ -1,4 +1,4 @@
-class reference{
+class variable{
     public static void main(String[] arg){
         //Declaring and initializing variables
         int age =21;
