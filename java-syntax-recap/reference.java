@@ -1,4 +1,4 @@
-class recap{
+class reference{
     public static void main(String[] arg){
         //Declaring and initializing variables
         int age =21;
