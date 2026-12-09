@@ -1,0 +1,49 @@
+Java Objects
+An object is an instance of a class created during program execution. It has three main characteristics:
+
+State refers to the values stored in an object's instance fields.
+Behavior refers to the operations performed through its methods.
+Identity distinguishes an object from other objects, even when they have the same field values.
+Classes-and-object
+Object Declaration and Instantiation
+Object creation involves declaring a reference variable, creating an object, and assigning its reference.
+
+Declaration/Instantiation and Initialization
+This declares a reference variable named tuffy. No Dog object is created at this stage. The local variable must be assigned before use.
+
+Dog tuffy;  //Declaration
+
+The new keyword creates an object, invokes its constructor, and returns a reference to it.
+
+tuffy = new Dog("Tuffy", 5);  //Instantiation and Initialization
+
+Ways to Create Objects
+Java provides several ways to create objects. The most common is using the new keyword.
+
+1. Using the new Keyword
+The new keyword creates an instance of a class and invokes its constructor.
+
+Student s = new Student(10, "Alice");
+
+Here, s holds a reference to the newly created Student object.
+
+2. Using Reflection
+Reflection allows objects to be created dynamically at runtime.
+
+Student s = Student.class.getDeclaredConstructor().newInstance();
+
+This example requires an accessible no-argument constructor and appropriate exception handling.
+
+3. Using the clone() Method
+The clone() method can create a copy of an existing object.
+
+Geeks g2 = (Geeks) g1.clone();
+
+The class must support cloning, typically by implementing Cloneable and overriding clone(). The default cloning behavior creates a shallow copy.
+
+4. Using Deserialization
+Deserialization reconstructs an object from a serialized byte stream.
+
+Student s = (Student) in.readObject();
+
+Here, in is an ObjectInputStream. The class must support Java serialization, and the stream must contain a compatible serialized object.
