@@ -17,7 +17,7 @@ public class instanceandstatic {
         System.out.println(obj.sum(a, b)); //syntax = objectName.methodName()
 
         //calling static method
-        System.out.println(instanceandstatic.mult(a, b)); //syntax = className.methodName()
+        System.out.println(instanceandstatic.mult(a, b)); //syntax = className.methodName() or can be simply called methodName()
 
         //calling predefined method
         System.out.println(Math.max(a, b));
