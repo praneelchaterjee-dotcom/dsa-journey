@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class prime {
-    static boolean prime(int num){
+    static boolean primenum(int num){
         if(num==1 || num==0)
         return false;
         for(int i=2;i<num;i++){
@@ -15,7 +15,7 @@ public class prime {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the number: ");
         int n = sc.nextInt();
-        System.out.println(prime(n));
+        System.out.println(primenum(n));
         sc.close();
     }
 }
